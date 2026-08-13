@@ -1,0 +1,113 @@
+{
+  "tasks": [
+    {
+      "id": "demo-1",
+      "title": "🚀 Complete TaskFlow Pro UI System",
+      "description": "Finalize glassmorphism styling, responsive grid, dynamic HSL dark/light tokens, and sound effects.",
+      "category": "Work",
+      "priority": "urgent",
+      "dueDate": "2026-08-13",
+      "dueTime": "17:00",
+      "tags": [
+        "design",
+        "ui",
+        "frontend"
+      ],
+      "completed": false,
+      "createdAt": 1786526617616,
+      "subtasks": [
+        {
+          "id": "st-1",
+          "title": "Design color variables & tokens",
+          "completed": true
+        },
+        {
+          "id": "st-2",
+          "title": "Implement HTML5 Dialog top-layer animations",
+          "completed": true
+        },
+        {
+          "id": "st-3",
+          "title": "Add HTML5 Drag and Drop reordering",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "demo-2",
+      "title": "🏃 30-Minute High Intensity Workout",
+      "description": "Maintain health streak with afternoon cardio and stretching session.",
+      "category": "Health",
+      "priority": "high",
+      "dueDate": "2026-08-13",
+      "dueTime": "18:30",
+      "tags": [
+        "fitness",
+        "routine"
+      ],
+      "completed": true,
+      "createdAt": 1786440217616,
+      "subtasks": [
+        {
+          "id": "st-4",
+          "title": "Warm-up 5 mins",
+          "completed": true
+        },
+        {
+          "id": "st-5",
+          "title": "Cardio intervals",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "demo-3",
+      "title": "🛒 Weekly Organic Grocery Shopping",
+      "description": "Pick up fresh produce, oat milk, and high-protein snacks.",
+      "category": "Shopping",
+      "priority": "medium",
+      "dueDate": "2026-08-14",
+      "dueTime": "",
+      "tags": [
+        "supplies",
+        "home"
+      ],
+      "completed": false,
+      "createdAt": 1786569817616,
+      "subtasks": [
+        {
+          "id": "st-6",
+          "title": "Oat milk & Greek yogurt",
+          "completed": true
+        },
+        {
+          "id": "st-7",
+          "title": "Fresh berries & bananas",
+          "completed": false
+        },
+        {
+          "id": "st-8",
+          "title": "Avocados & spinach",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "demo-4",
+      "title": "💡 Brainstorm Q3 App Feature Ideas",
+      "description": "Explore AI assistant integration, multi-device sync, and custom themes.",
+      "category": "Ideas",
+      "priority": "low",
+      "dueDate": "",
+      "dueTime": "",
+      "tags": [
+        "roadmap",
+        "planning"
+      ],
+      "completed": false,
+      "createdAt": 1786605817616,
+      "subtasks": []
+    }
+  ],
+  "streak": 3
+}
